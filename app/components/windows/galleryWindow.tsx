@@ -19,7 +19,6 @@ export default function GalleryWindow() {
             alt={`Gallery photo ${index + 1}`}
             className="gallery-image"
           />
-          <div className="gallery-caption">photo by: photo taker</div>
         </div>
       ))}
     </div>
