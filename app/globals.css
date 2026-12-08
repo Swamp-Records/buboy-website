@@ -528,6 +528,20 @@ button.control {
   background: #fafaf4;
 }
 
+/* ── Coming soon states ──────────────────────────────────── */
+
+.coming-soon {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  color: #000000;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  text-transform: lowercase;
+}
+
 /* ── Nav grid ────────────────────────────────────────────── */
 
 .nav-grid {
